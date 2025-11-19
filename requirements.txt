@@ -1,7 +1,28 @@
-ccxt
-openai
-pandas
-schedule
-python-dotenv
-requests
-urllib3
+# 核心依赖
+openai>=1.0.0
+ccxt>=4.0.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+schedule>=1.2.0
+requests>=2.31.0
+urllib3>=2.0.0
+
+# 数据分析和可视化
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# 配置管理
+pyyaml>=6.0.0
+
+# 可选：数据库（如果需要更高级的数据库）
+# sqlalchemy>=2.0.0
+# psycopg2-binary>=2.9.0  # PostgreSQL
+
+# 可选：Web界面
+# flask>=3.0.0
+# dash>=2.14.0
+
+# 开发工具（可选）
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0

@@ -1,0 +1,65 @@
+# 交易机器人配置文件
+
+trading:
+  # 交易所选择: binance 或 okx
+  exchange: binance
+
+  # 交易对
+  symbol: "BTC/USDT"
+
+  # 每次交易数量 (BTC)
+  amount: 0.001
+
+  # 杠杆倍数
+  leverage: 10
+
+  # K线周期: 1m, 5m, 15m, 30m, 1h, 4h, 1d
+  timeframe: "15m"
+
+  # 测试模式 (true=模拟交易, false=真实交易)
+  test_mode: true
+
+# 风险管理配置
+risk_management:
+  # 最大持仓价值 (USDT)
+  max_position_value: 1000
+
+  # 每日最大交易次数
+  max_daily_trades: 20
+
+  # 每日最大亏损 (USDT)
+  max_daily_loss: 100
+
+  # 最大回撤比例 (0.2 = 20%)
+  max_drawdown: 0.2
+
+  # 每次交易风险比例 (0.02 = 2%)
+  risk_per_trade: 0.02
+
+  # 最大连续亏损次数（触发冷静期）
+  max_consecutive_losses: 3
+
+  # 冷静期时长（秒）
+  cooldown_period: 3600
+
+# 通知配置
+notifications:
+  # 启用Telegram通知
+  enable_telegram: false
+
+  # Telegram Bot Token (从 @BotFather 获取)
+  telegram_bot_token: ""
+
+  # Telegram Chat ID (发送消息给谁)
+  telegram_chat_id: ""
+
+# 日志配置
+logging:
+  # 日志级别: DEBUG, INFO, WARNING, ERROR
+  level: "INFO"
+
+  # 日志文件最大大小 (字节)
+  max_file_size: 10485760  # 10MB
+
+  # 保留的日志文件数量
+  backup_count: 5
